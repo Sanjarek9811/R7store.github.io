@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>R7SHOP | Zamonaviy savdo sayti</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <div class="brand">
+          <div class="brand-mark">R</div>
+          <div>
+            <p class="brand-title">R7SHOP</p>
+            <p class="brand-subtitle">Premium onlayn do'kon</p>
+          </div>
+        </div>
+        <nav class="nav-links">
+          <a href="sell.html">E'lon bering</a>
+          <a href="cart.html">Savatcha</a>
+          <a href="profile.html">Profil</a>
+          <a href="features.html">Xususiyatlar</a>
+          <a href="support.html">Qo'llab-quvvatlash</a>
+          <a href="login.html" class="auth-link">Kirish</a>
+          <a href="register.html" class="auth-link">Ro'yxatdan o'tish</a>
+          <a href="#" id="logoutLink" class="logout-link hidden">Chiqish</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero-panel">
+          <div class="hero-copy">
+            <p class="eyebrow">Chiroyli xarid, oson qilib</p>
+            <h1>Zamonaviy savdo tajribasi bilan premium texnika</h1>
+            <p>Kurat qilingan noutbuklar, stol kompyuterlari va aksessuarlarni kashf eting. Tez, ravshan va ishonchli xarid tajribasi.</p>
+            <div class="hero-actions">
+              <a class="button primary" href="sell.html">E'lon berishni boshlash</a>
+              <a class="button secondary" href="features.html">Nega R7SHOP</a>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="hero-card">
+              <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=900&q=80" alt="Noutbuk va kompyuter" />
+              <div class="hero-card-meta">
+                <p>Texnika</p>
+                <h2>Eng yaxshi kompyuter yechimlari</h2>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="features" class="feature-strip">
+          <article>
+            <span>⚡</span>
+            <h3>Tez qidiruv</h3>
+            <p>Filtrlar yordamida noutbuk va kompyuter texnikasini bir necha soniyada toping.</p>
+          </article>
+          <article>
+            <span>💻</span>
+            <h3>Premium texnika</h3>
+            <p>Intel, AMD va Apple platformalardagi noutbuklar, kuchli ish stantsiyalari va ishonchli aksessuarlar.</p>
+          </article>
+          <article>
+            <span>📦</span>
+            <h3>Sodda xarid</h3>
+            <p>Savatni boshqarish, to'lovni tezlashtirish va yetkazib berish ma'lumotlarini osongina ko'ring.</p>
+          </article>
+          <article>
+            <span>☎️</span>
+            <h3>Qo'llab-quvvatlash</h3>
+            <p>Telefon, email va Telegram orqali 09:00–20:00 gacha yordam beramiz.</p>
+          </article>
+        </section>
+
+        <section id="market" class="products-section">
+          <div class="section-header">
+            <div>
+              <p class="eyebrow">Bozor e'lonlari</p>
+              <h2>Eng yangi texnika e'lonlarini ko'ring</h2>
+            </div>
+          </div>
+          
+          <div class="search-controls">
+            <div class="search-control search-box">
+              <input type="text" id="searchInput" placeholder="🔍 Qidiruv..." />
+            </div>
+            <div class="search-control category-box">
+              <select id="categoryFilter">
+                <option value="all">📁 Barcha</option>
+                <option value="laptop">💻 Noutbuk</option>
+                <option value="desktop">🖥️ Kompyuter</option>
+                <option value="monitor">📺 Monitor</option>
+                <option value="accessory">⌨️ Aksessuar</option>
+              </select>
+            </div>
+            <div class="search-control sort-box">
+              <select id="sortSelect">
+                <option value="newest">📅 Eng yangi</option>
+                <option value="price-low">📈 Pastdan yuqori</option>
+                <option value="price-high">📉 Yuqoridan pasta</option>
+              </select>
+            </div>
+            <a class="button primary search-control add-listing-btn" href="sell.html">➕ E'lon</a>
+          </div>
+
+          <div id="homepageListingFeed" class="product-grid"></div>
+        </section>
+
+        <section id="contact" class="contact-section">
+          <div class="section-header">
+            <div>
+              <p class="eyebrow">Kontakt</p>
+              <h2>Biz bilan bog'laning</h2>
+            </div>
+          </div>
+          <div class="contact-grid">
+            <div class="contact-card">
+              <h3>Manzil</h3>
+              <p>Hozirda bizning ofisimiz mavjud emas</p>
+            </div>
+            <div class="contact-card">
+              <h3>Telefon</h3>
+              <p>+998 20 028 04 17</p>
+              <p>Javob berilmasligi mumkun</p>
+            </div>
+            <div class="contact-card">
+              <h3>Email</h3>
+              <p>sanjarbek.r7blog@gmail.com</p>
+            </div>
+            <div class="contact-card">
+              <h3>Ish vaqti</h3>
+              <p>Dushanba – Shanba: 09:00 – 20:00</p>
+              <p>Yakshanba: Dam olish kuni</p>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer id="footer" class="site-footer">
+        <div>
+          <h2>R7SHOP</h2>
+          <p>Har bir qurilmada nafis va oson ko'rinish uchun yaratilgan.</p>
+        </div>
+        <div class="footer-links">
+          <a href="sell.html">E'lon bering</a>
+          <a href="features.html">Xususiyatlar</a>
+          <a href="support.html">Qo'llab-quvvatlash</a>
+        </div>
+      </footer>
+    </div>
+
+    <div class="toast hidden" id="toast">Mahsulot savatga qo'shildi</div>
+    <script src="auth.js"></script>
+  </body>
+</html>

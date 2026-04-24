@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>R7SHOP | Kirish</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <div class="brand">
+          <div class="brand-mark">R</div>
+          <div>
+            <p class="brand-title">R7SHOP</p>
+            <p class="brand-subtitle">Premium onlayn do'kon</p>
+          </div>
+        </div>
+        <nav class="nav-links">
+          <a href="index.html">Bosh sahifa</a>
+          <a href="sell.html">E'lon bering</a>
+          <a href="features.html">Xususiyatlar</a>
+          <a href="support.html">Qo'llab-quvvatlash</a>
+          <a href="register.html">Ro'yxatdan o'tish</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="auth-section">
+          <div class="auth-container">
+            <p class="eyebrow">Kirish</p>
+            <h1>R7SHOP hisobiga kiring</h1>
+            <p class="auth-subtitle">E'lon berish va o'z texnika buyumlaringizni joylash uchun tizimga kiring.</p>
+            <form class="auth-form" id="loginForm">
+              <div class="form-group">
+                <label for="loginEmail">Email</label>
+                <input id="loginEmail" type="email" required placeholder="email@misol.uz" />
+              </div>
+              <div class="form-group">
+                <label for="loginPassword">Parol</label>
+                <input id="loginPassword" type="password" required placeholder="Parolni kiriting" />
+              </div>
+              <button type="submit" class="button primary">Kirish</button>
+              <p class="auth-note">Agar hisobingiz bo'lmasa, <a href="register.html">ro'yxatdan o'ting</a>.</p>
+              <p class="auth-message" id="authMessage"></p>
+            </form>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="auth.js"></script>
+  </body>
+</html>

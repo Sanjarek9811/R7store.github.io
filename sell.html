@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>R7SHOP | E'lon bering</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <div class="brand">
+          <div class="brand-mark">R</div>
+          <div>
+            <p class="brand-title">R7SHOP</p>
+            <p class="brand-subtitle">Premium onlayn do'kon</p>
+          </div>
+        </div>
+        <nav class="nav-links">
+          <a href="index.html">Bosh sahifa</a>
+          <a href="sell.html">E'lon bering</a>
+          <a href="cart.html">Savatcha</a>
+          <a href="profile.html">Profil</a>
+          <a href="features.html">Xususiyatlar</a>
+          <a href="support.html">Qo'llab-quvvatlash</a>
+          <a href="login.html" class="auth-link">Kirish</a>
+          <a href="register.html" class="auth-link">Ro'yxatdan o'tish</a>
+          <a href="#" id="logoutLink" class="logout-link hidden">Chiqish</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="auth-section">
+          <div class="auth-container">
+            <p class="eyebrow">E'lon joylash</p>
+            <h1>O'zingizning texnika e'lonlaringizni joylang</h1>
+            <p class="auth-subtitle">Avval kirish qiling yoki ro'yxatdan o'ting, so'ngra e'lon berish formasini to'ldiring.</p>
+            <form class="auth-form" id="sellForm">
+              <div class="form-group">
+                <label for="itemTitle">Mahsulot nomi</label>
+                <input id="itemTitle" type="text" required placeholder="Noutbuk, stol kompyuter yoki aksessuar nomi" />
+              </div>
+              <div class="form-group">
+                <label for="itemCategory">Toifa</label>
+                <select id="itemCategory" required>
+                  <option value="">Tanlang</option>
+                  <option value="laptop">Noutbuk</option>
+                  <option value="desktop">Kompyuter</option>
+                  <option value="monitor">Monitor</option>
+                  <option value="accessory">Aksessuar</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="itemPrice">Narxi (USD)</label>
+                <input id="itemPrice" type="number" required placeholder="0" />
+              </div>
+              <div class="form-group">
+                <label for="itemImages">Rasmlar (JPG/PNG, 5 tagacha)</label>
+                <input id="itemImages" type="file" multiple accept="image/jpeg,image/jpg,image/png" />
+                <p class="form-help">Rasmlar e'lon ustida ko'rinadi. Birinchi rasm asosiy bo'ladi.</p>
+              </div>
+              <div class="form-group">
+                <label for="itemDescription">Tavsif</label>
+                <textarea id="itemDescription" required placeholder="Mahsulot haqida qisqacha ma'lumot"></textarea>
+              </div>
+              <button type="submit" class="button primary">E'lonni yuborish</button>
+              <p class="auth-message" id="authMessage"></p>
+            </form>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="auth.js"></script>
+  </body>
+</html>
